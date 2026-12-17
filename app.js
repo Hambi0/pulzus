@@ -7,7 +7,7 @@ const S = {
   profile: LS.get('profile', { age: '', sex: 'M', weight: '', height: '' }),
   cards: LS.get('cards', ['steps', 'sleepMin', 'rhr', 'azm', 'cal', 'hrv']),
   accent: LS.get('accent', '#60A5FA'),
-  clientId: LS.get('clientId', ''),
+  clientId: LS.get('clientId', '') || '423784613478-ma15vto7re2uv42ghg009m1t0jcr25qt.apps.googleusercontent.com',
   useDemo: LS.get('useDemo', true),
   detail: null, detailRange: 30, sheet: null,
   live: { on: false, demo: false, hist: [], range: 1, name: '', timer: null, wake: null },
